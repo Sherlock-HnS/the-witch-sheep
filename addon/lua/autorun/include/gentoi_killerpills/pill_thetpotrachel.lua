@@ -256,6 +256,7 @@ local preservedmats = {
 pk_pills.register('PIll_rachel_ah', {
 
     printName = 'Rachel',
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
 
     model = "models/gentoi/anologhorror/Rachel.mdl",
 
